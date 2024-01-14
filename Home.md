@@ -16,3 +16,15 @@
 # Accomplishments 
 [Winter 2024](https://github.com/nikkinad/hello-world/wiki/Winter-2024) 
 
+# For Fun
+😂 😢 🦡 🧑‍🌾 🌷 🍀 🌟 🌚 
+
+| Nikki's Age| Date |
+| ----------- | ----------- |
+| 9 | 2014 |
+| 10 | 2015 |
+| 11 | 2016 |
+| 12 | 2017 |
+
+
+
